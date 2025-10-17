@@ -151,7 +151,6 @@
     (ok true)
   )
 )
-
 ;; Withdraw revenue (owner only)
 (define-public (withdraw (amount uint))
   (begin
