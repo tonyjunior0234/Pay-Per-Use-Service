@@ -134,7 +134,6 @@
 )
 
 ;; Admin Functions
-
 ;; Update service price (owner only)
 (define-public (set-service-price (new-price uint))
   (begin
