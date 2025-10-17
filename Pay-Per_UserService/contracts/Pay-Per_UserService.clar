@@ -108,7 +108,6 @@
     (ok true)
   )
 )
-
 ;; Use service multiple times
 (define-public (use-service-bulk (times uint))
   (let
