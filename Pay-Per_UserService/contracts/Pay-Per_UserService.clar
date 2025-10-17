@@ -159,7 +159,6 @@
     (as-contract (stx-transfer? amount tx-sender contract-owner))
   )
 )
-
 ;; Gift credits to a user (owner only)
 (define-public (gift-credits (recipient principal) (credits uint))
   (let
