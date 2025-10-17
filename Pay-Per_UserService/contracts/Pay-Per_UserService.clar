@@ -85,7 +85,6 @@
     (ok credits-to-add)
   )
 )
-
 ;; Use the service (consumes one credit)
 (define-public (use-service)
   (let
