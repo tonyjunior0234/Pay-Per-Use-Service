@@ -143,7 +143,6 @@
     (ok true)
   )
 )
-
 ;; Pause/unpause service (owner only)
 (define-public (set-service-status (paused bool))
   (begin
